@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Frontend Assignment - Simplotel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="inner">
+      <nav class="nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Order</a></li>
+          <li><a href="#">Food</a></li>
+          <li><a href="#">Restaurant</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><img src="css/images/6.jpg" alt="Icon" class="nav-icon"></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="menu">☰</button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <h1>LOREM IPSUM</h1>
+        <p class="lead">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates ratione sequi, 
+          voluptatibus labore voluptas alias totam! Sapiente pariatur provident 
+          saepe laudantium perferendis harum, nihil necessitatibus iusto? Molestiae aliquid maiores omnis?
+        </p>
+        <a class="btn" href="#">Click Me</a>
+      </div>
+      <div class="hero-right">
+        <img src="css/images/2.jpg" alt="Hero image" onerror="imgError(this)">
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section">
+      <div class="gallery-inner">
+        <div class="gallery-left">
+          <div class="small-img"><img src="css/images/5.jpg" alt="Gallery 2" onerror="imgError(this)"></div>
+          <div class="small-img"><img src="css/images/3.jpg" alt="Gallery 3" onerror="imgError(this)"></div>
+        </div>
+
+        <div class="gallery-middle">
+          <img src="css/images/4.jpg" alt="Gallery 4" onerror="imgError(this)">
+        </div>
+
+        <div class="gallery-right">
+          <div class="callout">
+            <span class="small-kicker">LOREM IPSUM</span>
+            <h2>LOREM IPSUM<br/>SET ADEMIR</h2>
+            <span class="link-more">Click →</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FALLBACK FOR IMAGES -->
+  <script>
+    function imgError(img) {
+      console.warn('Image failed to load:', img.getAttribute('src'));
+      img.onerror = null;
+      const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'>
+        <rect width='100%' height='100%' fill='#f5f5f5'/>
+        <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='#999' font-family='Arial' font-size='22'>
+          Image not found
+        </text>
+      </svg>`;
+      img.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+      img.style.objectFit = 'cover';
+    }
+  </script>
+</body>
+</html>
